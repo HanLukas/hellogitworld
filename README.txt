@@ -14,4 +14,5 @@ We can, as an example effort, even modify this README and change it as if it wer
 
 This demo also includes an image with changes on a branch for examination of image diff on GitHub.
 
-Matěj Luňáček 
+Matěj Luňáček má tmavou plet
+
